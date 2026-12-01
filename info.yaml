@@ -27,7 +27,7 @@ pinout:
 
   # Outputs
   uo[0]: "o1"
-  uo[1]: "o2
+  uo[1]: "o2"
   uo[2]: "o3"
   uo[3]: "o4"
   uo[4]: "o5"
