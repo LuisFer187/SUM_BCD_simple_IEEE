@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Es un sumador de 4 bits, los bits de 0 a 4 son una entrada y los de 5 a 8 otra
 
 ## How to test
 
-Explain how to use your project
+Es un sumador de 4 bits, los bits de 0 a 4 son una entrada y los de 5 a 8 otra
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Es un sumador de 4 bits, los bits de 0 a 4 son una entrada y los de 5 a 8 otra
